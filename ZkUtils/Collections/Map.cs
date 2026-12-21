@@ -11,25 +11,25 @@ public class Map<TKey, TValue> : IMap<TKey, TValue> where TKey : notnull where T
         _dict = [];
 
     public Map(IDictionary<TKey, TValue> dictionary) =>
-        _dict = [with(dictionary)];
+        _dict = new(dictionary);
 
     public Map(IEnumerable<KeyValuePair<TKey, TValue>> collection) =>
-        _dict = [with(collection)];
+        _dict = new(collection);
 
     public Map(IEqualityComparer<TKey>? comparer) =>
-        _dict = [with(comparer)];
+        _dict = new(comparer);
 
     public Map(int capacity) =>
-        _dict = [with(capacity)];
+        _dict = new(capacity);
 
     public Map(IDictionary<TKey, TValue> dictionary, IEqualityComparer<TKey>? comparer) =>
-        _dict = [with(dictionary, comparer)];
+        _dict = new(dictionary, comparer);
 
     public Map(IEnumerable<KeyValuePair<TKey, TValue>> collection, IEqualityComparer<TKey>? comparer) =>
-        _dict = [with(collection, comparer)];
+        _dict = new(collection, comparer);
 
     public Map(int capacity, IEqualityComparer<TKey>? comparer) =>
-        _dict = [with(capacity, comparer)];
+        _dict = new(capacity, comparer);
     public int Count =>
                 _dict.Count;
 
