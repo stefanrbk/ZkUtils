@@ -9,6 +9,9 @@ public static partial class Extensions
         public bool IsWithin(T min, T max) =>
             value >= min && value <= max;
 
+        public bool IsWithinExclusiveMax(T min, T max) =>
+            value >= min && value < max;
+
         public bool IsWithinExclusive(T min, T max) =>
             value >= min && value <= max;
     }
