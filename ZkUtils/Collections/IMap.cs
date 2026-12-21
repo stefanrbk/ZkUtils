@@ -2,6 +2,7 @@
 
 namespace ZkUtils.Collections;
 
+// ReSharper disable once PossibleInterfaceMemberAmbiguity
 public interface IMap<TKey, TValue> : IReadOnlyMap<TKey, TValue>, ICollection<KeyValuePair<TKey, TValue>> where TValue : class?
 {
     [MaybeNull]
